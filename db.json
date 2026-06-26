@@ -1,0 +1,252 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "123456",
+      "name": "系统管理员",
+      "role": "admin",
+      "avatar": ""
+    },
+    {
+      "id": 2,
+      "username": "zhangsan",
+      "password": "123456",
+      "name": "张三",
+      "role": "user",
+      "avatar": ""
+    },
+    {
+      "id": 3,
+      "username": "lisi",
+      "password": "123456",
+      "name": "李四",
+      "role": "user",
+      "avatar": ""
+    },
+    {
+      "id": 4,
+      "username": "wangwu",
+      "password": "123456",
+      "name": "王五",
+      "role": "user",
+      "avatar": ""
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1,
+      "userId": 2,
+      "title": "高等数学复习",
+      "content": "复习第三章微积分内容，完成课后习题",
+      "startTime": "2026-06-05 09:00",
+      "remindTime": "2026-06-05 08:30",
+      "status": "completed",
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "title": "英语四级听力",
+      "content": "完成一套听力模拟题并整理错题",
+      "startTime": "2026-06-05 14:00",
+      "remindTime": "2026-06-05 13:45",
+      "status": "pending",
+      "categoryId": 2
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "title": "社团活动",
+      "content": "参加计算机协会技术分享会",
+      "startTime": "2026-06-05 19:00",
+      "remindTime": "2026-06-05 18:30",
+      "status": "completed",
+      "categoryId": 3
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "title": "数据结构实验",
+      "content": "完成链表实验报告",
+      "startTime": "2026-06-05 10:00",
+      "remindTime": "2026-06-05 09:30",
+      "status": "pending",
+      "categoryId": 1
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "title": "晨跑打卡",
+      "content": "操场慢跑3公里",
+      "startTime": "2026-06-05 06:30",
+      "remindTime": "2026-06-05 06:15",
+      "status": "completed",
+      "categoryId": 4
+    }
+  ],
+  "scheduleCategories": [
+    {
+      "id": 1,
+      "name": "学习",
+      "color": "#409EFF",
+      "sort": 1
+    },
+    {
+      "id": 2,
+      "name": "考试",
+      "color": "#E6A23C",
+      "sort": 2
+    },
+    {
+      "id": 3,
+      "name": "活动",
+      "color": "#67C23A",
+      "sort": 3
+    },
+    {
+      "id": 4,
+      "name": "生活",
+      "color": "#909399",
+      "sort": 4
+    },
+    {
+      "id": 5,
+      "name": "1111",
+      "color": "#40ff6d",
+      "sort": 5
+    }
+  ],
+  "plans": [
+    {
+      "title": "四级备考计划",
+      "target": "2026年12月通过英语四级考试，目标550分",
+      "progress": 65,
+      "createTime": "2026-01-15",
+      "status": "approved",
+      "id": 1,
+      "userId": 2
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "title": "Python数据分析",
+      "target": "学习Pandas和NumPy，完成数据分析项目",
+      "progress": 10,
+      "createTime": "2026-05-20",
+      "status": "pending"
+    },
+    {
+      "title": "六级",
+      "target": "森岛帆高好久没喝哪个服v的处罚",
+      "progress": 95,
+      "createTime": "2026-06-15",
+      "status": "approved",
+      "userId": 2,
+      "id": 5
+    },
+    {
+      "id": 6,
+      "title": "222",
+      "target": "发给好姐妹，了，康城",
+      "progress": 53,
+      "status": "approved",
+      "userId": 2,
+      "createTime": "2026-06-18"
+    }
+  ],
+  "checkIns": [
+    {
+      "id": 1,
+      "userId": 2,
+      "planId": 1,
+      "date": "2026-06-01",
+      "duration": 90,
+      "note": "背单词50个，听力30分钟"
+    },
+    {
+      "planId": 5,
+      "date": "2026-06-16",
+      "duration": 45,
+      "note": "知道苟富贵",
+      "userId": 2,
+      "id": 5
+    },
+    {
+      "planId": 6,
+      "date": "2026-06-19",
+      "duration": 20,
+      "note": "",
+      "userId": 2,
+      "id": 6
+    }
+  ],
+  "goals": [
+    {
+      "id": 1,
+      "userId": 2,
+      "content": "本学期GPA达到3.5以上",
+      "percent": 70,
+      "status": "active",
+      "createTime": "2026-02-01",
+      "archived": false
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "content": "参加一次编程竞赛并获奖",
+      "percent": 45,
+      "status": "active",
+      "createTime": "2026-03-10",
+      "archived": false
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "content": "每天阅读30分钟专业书籍",
+      "percent": 80,
+      "status": "active",
+      "createTime": "2026-01-20",
+      "archived": false
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "content": "完成毕业设计初稿",
+      "percent": 100,
+      "status": "completed",
+      "createTime": "2025-09-01",
+      "archived": true
+    }
+  ],
+  "goalRecords": [
+    {
+      "id": 1,
+      "userId": 2,
+      "goalId": 1,
+      "date": "2026-05-01",
+      "note": "期中考试均分85"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "goalId": 1,
+      "date": "2026-05-15",
+      "note": "线性代数测验92分"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "goalId": 2,
+      "date": "2026-04-20",
+      "note": "完成校内ACM选拔赛"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "goalId": 3,
+      "date": "2026-06-01",
+      "note": "连续阅读30天"
+    }
+  ]
+}

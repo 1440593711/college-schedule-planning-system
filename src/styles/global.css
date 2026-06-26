@@ -1,0 +1,79 @@
+/* 全局样式重置：清除默认内外边距，统一盒模型 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 设置根标签高度为100%，统一页面默认字体 */
+html, body, #app {
+  height: 100%;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+}
+
+/* 淡入淡出过渡动画：过渡时长与动画曲线 */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+/* 动画初始/结束状态：透明度为0 */
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* 页面外层容器：设置内边距，自适应高度 */
+.page-container {
+  padding: 20px;
+  min-height: auto;
+}
+
+/* 页面头部布局：左右两端对齐，垂直居中，底部外边距 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* 页面标题样式：字号、字重、文字颜色 */
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #303133;
+}
+
+/* 搜索栏布局：弹性排列，设置间距，自动换行 */
+.search-bar {
+  margin-bottom: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* 数据统计卡片：居中对齐，内边距 */
+.stat-card {
+  text-align: center;
+  padding: 20px;
+}
+
+/* 统计数字样式：大号字体、加粗、主题色 */
+.stat-card .num {
+  font-size: 32px;
+  font-weight: bold;
+  color: #409EFF;
+}
+
+/* 统计标签文字：小号字体、浅灰色，顶部外边距 */
+.stat-card .label {
+  font-size: 14px;
+  color: #909399;
+  margin-top: 8px;
+}
+
+/* 空数据占位容器：上下内边距，文字居中 */
+.empty-wrap {
+  padding: 60px 0;
+  text-align: center;
+}
